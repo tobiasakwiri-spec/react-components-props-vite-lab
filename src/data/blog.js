@@ -1,31 +1,25 @@
-import logo from "../assets/logo";
+import logo from '../assets/Nyanga.png';
 
 const blogData = {
-  name: "Underreacted",
-  image: logo,
-  about: "A blog about learning React",
-  posts: [
-    {
-      id: 1,
-      title: "Components 101",
-      date: "December 15, 2020",
-      preview: "Setting up the building blocks of your site",
-      minutes: 5,
-    },
-    {
-      id: 2,
-      title: "React Data Flow",
-      date: "December 11, 2020",
-      preview: "Passing props is never passé",
-      minutes: 15,
-    },
-    {
-      id: 3,
-      title: "Function vs Class Components",
-      preview: "React, meet OOJS.",
-      minutes: 47,
-    },
-  ],
+    name: "My Personal Blog",
+    image: logo,
+    about: "Welcome to my personal blog! Here i share thoughts, tutorials, and updates.",
+    posts: [
+        {
+            id: 1,
+            title: "Getting Started with React",
+            date: "November 25, 2026",
+            preview: "Learning how components, props, and JSX work together to build user interfaces.",
+            minutes: 10,
+        },
+        {
+            id: 2,
+            title: "Understanding Vite and Assets",
+            date: "November 26, 2026",
+            preview: "How to properly import local images into React components using ES module.",
+            minutes: 20,
+        },
+    ],
 };
 
 export default blogData;
